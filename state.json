@@ -146,7 +146,7 @@
     "744": {
       "first_seen": "2026-11-12T18:15:00.691227+09:00",
       "id": "744",
-      "last_seen": "2026-12-05T23:56:59.259409+09:00",
+      "last_seen": "2026-12-06T00:06:59.284771+09:00",
       "miss": 0,
       "status": "open",
       "theater": "TOHOシネマズ 日本橋",
@@ -158,8 +158,8 @@
   "last_fail_alert": "2026-11-30T22:25:49.256499+09:00",
   "last_heartbeat": "2026-12-04T05:55:16.434876+09:00",
   "last_send_error": "",
-  "last_success_date": "2026-12-05",
-  "last_success_hour": "2026-12-05T23:00+09:00",
+  "last_success_date": "2026-12-06",
+  "last_success_hour": "2026-12-06T00:00+09:00",
   "outbox": [],
   "topic_set": true
 }
