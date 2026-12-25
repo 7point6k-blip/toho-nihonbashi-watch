@@ -344,9 +344,14 @@
       "kind": "error",
       "note": "関東全域の一覧: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded. / 中央区の一覧: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded. / 関東フリーワード検索: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded.",
       "ts": "2026-12-25T18:48:05.252653+09:00"
+    },
+    {
+      "kind": "error",
+      "note": "関東全域の一覧: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded. / 中央区の一覧: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded. / 関東フリーワード検索: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded.",
+      "ts": "2026-12-26T06:48:17.177473+09:00"
     }
   ],
-  "fail_streak": 408,
+  "fail_streak": 409,
   "jobs": {
     "744": {
       "first_seen": "2026-11-12T18:15:00.691227+09:00",
@@ -360,7 +365,7 @@
       "wage": "時給 1,280円以上"
     }
   },
-  "last_fail_alert": "2026-12-25T18:48:05.252653+09:00",
+  "last_fail_alert": "2026-12-26T06:48:17.177473+09:00",
   "last_heartbeat": "2026-12-18T16:07:59.344334+09:00",
   "last_send_error": "",
   "last_success_date": "2026-12-23",
