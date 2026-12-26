@@ -374,14 +374,19 @@
       "kind": "error",
       "note": "関東全域の一覧: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded. / 中央区の一覧: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded. / 関東フリーワード検索: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded.",
       "ts": "2026-12-27T04:07:45.543642+09:00"
+    },
+    {
+      "kind": "recovered",
+      "note": "",
+      "ts": "2026-12-27T04:37:46.074172+09:00"
     }
   ],
-  "fail_streak": 5,
+  "fail_streak": 0,
   "jobs": {
     "744": {
       "first_seen": "2026-11-12T18:15:00.691227+09:00",
       "id": "744",
-      "last_seen": "2026-12-27T03:37:45.531574+09:00",
+      "last_seen": "2026-12-27T04:37:46.074172+09:00",
       "miss": 0,
       "status": "open",
       "theater": "TOHOシネマズ 日本橋",
@@ -394,7 +399,7 @@
   "last_heartbeat": "2026-12-27T02:37:45.710918+09:00",
   "last_send_error": "",
   "last_success_date": "2026-12-27",
-  "last_success_hour": "2026-12-27T03:00+09:00",
+  "last_success_hour": "2026-12-27T04:00+09:00",
   "outbox": [],
   "topic_set": true
 }
