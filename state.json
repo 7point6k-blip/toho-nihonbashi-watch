@@ -1,11 +1,6 @@
 {
   "events": [
     {
-      "kind": "error",
-      "note": "関東全域の一覧: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded. / 中央区の一覧: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded. / 関東フリーワード検索: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded.",
-      "ts": "2026-11-30T01:58:27.782688+09:00"
-    },
-    {
       "kind": "recovered",
       "note": "",
       "ts": "2026-11-30T05:04:19.460764+09:00"
@@ -499,14 +494,19 @@
       "kind": "error",
       "note": "関東全域の一覧: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded. / 中央区の一覧: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded. / 関東フリーワード検索: TimeoutError: Page.wait_for_function: Timeout 20000ms exceeded.",
       "ts": "2026-12-30T11:32:48.453162+09:00"
+    },
+    {
+      "kind": "recovered",
+      "note": "",
+      "ts": "2026-12-30T13:32:49.002894+09:00"
     }
   ],
-  "fail_streak": 167,
+  "fail_streak": 0,
   "jobs": {
     "744": {
       "first_seen": "2026-11-12T18:15:00.691227+09:00",
       "id": "744",
-      "last_seen": "2026-12-28T22:17:22.911493+09:00",
+      "last_seen": "2026-12-30T13:32:49.002894+09:00",
       "miss": 0,
       "status": "open",
       "theater": "TOHOシネマズ 日本橋",
@@ -518,8 +518,8 @@
   "last_fail_alert": "2026-12-30T11:32:48.453162+09:00",
   "last_heartbeat": "2026-12-27T02:37:45.710918+09:00",
   "last_send_error": "",
-  "last_success_date": "2026-12-28",
-  "last_success_hour": "2026-12-28T22:00+09:00",
+  "last_success_date": "2026-12-30",
+  "last_success_hour": "2026-12-30T13:00+09:00",
   "outbox": [],
   "topic_set": true
 }
